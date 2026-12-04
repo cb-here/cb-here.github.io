@@ -8,7 +8,7 @@ import DitherVeil from '@/components/react-bits/dither-veil'
 
 const socials = [
   { label: 'GitHub', src: '/images/footer/github-logo.webp', href: 'https://github.com/cb-here' },
-  { label: 'Email', src: '/images/footer/gmail.webp', href: 'mailto:cbv934@gmail.com' },
+  { label: 'Email', src: '/images/footer/gmail.webp', href: 'mailto:cbhere42@gmail.com' },
   {
     label: 'LinkedIn',
     src: '/images/footer/linkedin.webp',

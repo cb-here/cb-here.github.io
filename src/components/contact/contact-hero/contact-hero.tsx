@@ -16,7 +16,7 @@ import ContactForm from '@/components/contact/contact-form/contact-form'
 const SOCIALS = [
   { label: 'Github', icon: GithubIcon, href: 'https://github.com/cb-here' },
   { label: 'LinkedIn', icon: LinkedinIcon, href: 'https://linkedin.com/in/chandrabhushan-vishwakarma-323347352' },
-  { label: 'Email', icon: MailIcon, href: 'mailto:cbv934@gmail.com' }
+  { label: 'Email', icon: MailIcon, href: 'mailto:cbhere42@gmail.com' }
 ]
 
 const ContactHero = () => {
