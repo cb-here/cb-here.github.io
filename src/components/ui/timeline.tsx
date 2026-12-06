@@ -78,6 +78,7 @@ const Timeline = ({ data }: { data: TimelineEntry[] }) => {
   const rowNodes = useRef<Array<HTMLDivElement | null>>([])
   const indexNodes = useRef<Array<HTMLDivElement | null>>([])
   const [segments, setSegments] = useState<Segment[]>([])
+  const [contentHeight, setContentHeight] = useState(0)
 
   useEffect(() => {
     if (!contentRef.current) return
@@ -109,6 +110,7 @@ const Timeline = ({ data }: { data: TimelineEntry[] }) => {
       })
 
       setSegments(nextSegments)
+      setContentHeight(contentRef.current!.offsetHeight)
     }
 
     measure()
@@ -122,11 +124,10 @@ const Timeline = ({ data }: { data: TimelineEntry[] }) => {
 
   const { scrollYProgress } = useScroll({
     target: containerRef,
-    offset: ['start 80%', 'end 60%']
+    offset: ['start 60%', 'end 60%']
   })
 
-  const totalHeight = segments.at(-1)?.end ?? 0
-  const revealed = useTransform(scrollYProgress, [0, 1], [0, totalHeight])
+  const revealed = useTransform(scrollYProgress, [0, 1], [0, contentHeight])
 
   return (
     <div ref={containerRef} className='relative w-full'>

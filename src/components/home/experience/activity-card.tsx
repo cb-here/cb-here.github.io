@@ -89,15 +89,15 @@ const ActivityCard = async () => {
 
       <div className='border-border -mx-6 border-t' />
 
-      <div className='min-w-0 space-y-8'>
+      <div className='-mx-6 min-w-0 space-y-4 sm:mx-0 sm:space-y-8'>
         {LOGO_ROWS.map((row, rowIndex) => (
           <div
             key={rowIndex}
-            className='overflow-hidden mask-[linear-gradient(to_right,transparent,black_5%,black_95%,transparent)]'
+            className='overflow-hidden mask-[linear-gradient(to_right,transparent,black_15%,black_85%,transparent)] sm:mask-[linear-gradient(to_right,transparent,black_5%,black_95%,transparent)]'
           >
             <div
               className={cn(
-                'flex w-max animate-[marquee_25s_linear_infinite] gap-8',
+                'flex w-max animate-[marquee_25s_linear_infinite] gap-5 sm:gap-8',
                 rowIndex % 2 === 1 && 'direction-reverse'
               )}
             >
@@ -105,11 +105,11 @@ const ActivityCard = async () => {
                 <div
                   key={`${name}-${logoIndex}`}
                   title={name}
-                  className='group/logo bg-background flex size-16 shrink-0 items-center justify-center rounded-md'
+                  className='group/logo bg-background flex size-13 shrink-0 items-center justify-center rounded-md sm:size-16'
                 >
                   <Icon
                     className={cn(
-                      'size-9 transition-transform duration-300 group-hover/logo:scale-110',
+                      'size-7.5 transition-transform sm:size-9 duration-300 group-hover/logo:scale-110',
                       className
                     )}
                   />

@@ -19,7 +19,7 @@ const socials = [
 const Footer = () => {
   return (
     <footer className='lg:px-10.5'>
-      <div className='mx-auto max-w-4xl space-y-12 pb-12 lg:border-x xl:max-w-245'>
+      <div className='mx-auto max-w-4xl space-y-12 pb-28 lg:border-x lg:pb-12 xl:max-w-245'>
         <div className='flex items-center gap-3'>
           <Separator className='flex-1' />
           <div className='flex items-center gap-3'>
