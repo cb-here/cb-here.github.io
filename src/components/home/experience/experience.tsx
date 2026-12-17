@@ -54,9 +54,9 @@ const EXPERIENCES = [
     period: '2024 -',
     status: { text: 'Ongoing · Personal', tone: 'accent' as const },
     stack: ['React', 'TypeScript', 'Node.js', 'Express', 'MongoDB', 'Python'],
-    achievement: 'Built and shipped Noter, QuickServe, Suno Kahani and more',
+    achievement: 'Built and shipped Abhyaas, QuickServe, Suno Kahani and more',
     description:
-      'Where most of the learning happens: a note-taking app, a household worker booking platform, a story-to-audio generator with Hinglish to Hindi translation, and a personalised learning path tool. No deadlines, no clients, just curiosity.'
+      'Where most of the learning happens: a learning notes site, a household worker booking platform, a story-to-audio generator with Hinglish to Hindi translation, and a personalised learning path tool. No deadlines, no clients, just curiosity.'
   }
 ]
 

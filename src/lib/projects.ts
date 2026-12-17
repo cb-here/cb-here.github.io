@@ -14,6 +14,19 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: 'abhyaas',
+    organisation: 'Personal Project',
+    role: 'Full Stack Developer',
+    logo: '/images/projects/abhyaas-logo.webp',
+    title: 'Abhyaas',
+    description:
+      'My learning notes as a website: the decisions, bugs and real code behind each project, with a quiz to test yourself.',
+    status: 'Deployed',
+    href: 'https://cb-here.github.io/abhyaas/',
+    image: '/images/projects/abhyaas.webp',
+    tools: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS']
+  },
+  {
     slug: 'suno-kahani',
     organisation: 'Personal Project',
     role: 'Full Stack Developer',
@@ -24,18 +37,6 @@ export const projects: Project[] = [
     href: 'https://suno-kahani.vercel.app/',
     image: '/images/projects/suno-kahani.webp',
     tools: ['React', 'Node.js', 'Express', 'TTS', 'Hinglish Translation']
-  },
-  {
-    slug: 'noter',
-    organisation: 'Personal Project',
-    role: 'Full Stack Developer',
-    logo: '/images/projects/noter-logo.webp',
-    title: 'Noter',
-    description: 'A note taking web app.',
-    status: 'Deployed',
-    href: 'https://noter-new.vercel.app/',
-    image: '/images/projects/noter.webp',
-    tools: ['React', 'TypeScript', 'Vercel', 'Node', 'Express']
   },
   {
     slug: 'quickserve',
