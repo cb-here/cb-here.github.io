@@ -4,6 +4,7 @@ import type { Project } from '@/lib/projects'
 // Component Imports
 import Eyebrow from '@/components/shared/eyebrow/eyebrow'
 import FeaturedWorkCard from './featured-work-card'
+import ProjectRow from './project-row'
 import { cn } from '@/lib/utils'
 
 type FeaturedWorksProps = {
@@ -11,21 +12,8 @@ type FeaturedWorksProps = {
   id?: string
   eyebrow?: string
   title?: string
-  layout?: 'bento' | 'vertical'
+  layout?: 'featured' | 'vertical'
   showBorder?: boolean
-}
-
-const CYCLE_SIZE = 3
-
-// Groups projects into cycles of [hero, grid, grid] for the bento layout
-const chunkIntoCycles = (projects: Project[]): Project[][] => {
-  const cycles: Project[][] = []
-
-  for (let i = 0; i < projects.length; i += CYCLE_SIZE) {
-    cycles.push(projects.slice(i, i + CYCLE_SIZE))
-  }
-
-  return cycles
 }
 
 const FeaturedWorks = ({
@@ -33,7 +21,7 @@ const FeaturedWorks = ({
   id = 'featured-works',
   eyebrow = 'Featured works',
   title = 'These are ones that taught me the most',
-  layout = 'bento',
+  layout = 'featured',
   showBorder = true
 }: FeaturedWorksProps) => {
   return (
@@ -51,24 +39,15 @@ const FeaturedWorks = ({
             ))}
           </div>
         ) : (
-          <div className='space-y-8'>
-            {chunkIntoCycles(projects).map((cycle, cycleIndex) => (
-              <div key={cycle[0].slug} className='space-y-8'>
-                <FeaturedWorkCard
-                  project={cycle[0]}
-                  variant='hero'
-                  imageSide={cycleIndex % 2 === 0 ? 'right' : 'left'}
-                />
-
-                {cycle.length > 1 && (
-                  <div className='grid gap-8 sm:grid-cols-2'>
-                    {cycle.slice(1).map(project => (
-                      <FeaturedWorkCard key={project.slug} project={project} variant='grid' />
-                    ))}
-                  </div>
-                )}
+          <div className='space-y-6 lg:space-y-10'>
+            {projects[0] && <FeaturedWorkCard project={projects[0]} variant='hero' />}
+            {projects.length > 1 && (
+              <div className='divide-y'>
+                {projects.slice(1).map(project => (
+                  <ProjectRow key={project.slug} project={project} />
+                ))}
               </div>
-            ))}
+            )}
           </div>
         )}
       </div>

@@ -3,9 +3,13 @@ import type { ComponentType } from 'react'
 import { AudioLinesIcon, CodeIcon, LanguagesIcon } from 'lucide-react'
 import {
   SiExpress,
+  SiFastapi,
+  SiLangchain,
   SiMongodb,
   SiNextdotjs,
   SiNodedotjs,
+  SiPostgresql,
+  SiPython,
   SiReact,
   SiTailwindcss,
   SiTypescript,
@@ -26,6 +30,10 @@ const TECH_ICONS: Record<string, TechIcon> = {
   'Node.js': { icon: SiNodedotjs, className: 'text-[#68A063]' },
   Express: { icon: SiExpress, className: 'text-black dark:text-white' },
   MongoDB: { icon: SiMongodb, className: 'text-[#4DB33D]' },
+  Python: { icon: SiPython, className: 'text-[#3776AB]' },
+  FastAPI: { icon: SiFastapi, className: 'text-[#009688]' },
+  LangGraph: { icon: SiLangchain, className: 'text-black dark:text-white' },
+  PostgreSQL: { icon: SiPostgresql, className: 'text-[#4169E1]' },
   Vercel: { icon: SiVercel, className: 'text-black dark:text-white' },
   TTS: { icon: AudioLinesIcon, className: 'text-accent' },
   'Hinglish Translation': { icon: LanguagesIcon, className: 'text-accent' }

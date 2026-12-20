@@ -1,4 +1,3 @@
-
 export type Project = {
   slug: string
   title: string
@@ -13,6 +12,19 @@ export type Project = {
 }
 
 export const projects: Project[] = [
+  {
+    slug: 'support-agent',
+    organisation: 'Personal Project',
+    role: 'Full Stack Developer',
+    logo: '/images/projects/support-agent-logo.webp',
+    title: 'AI Support Agent',
+    description:
+      'An AI support bot for an electronics store. It checks real orders, files refunds that a human must approve, and hands the chat to a support agent when it gets stuck.',
+    status: 'In Progress',
+    href: 'https://github.com/cb-here/support_agent_ai',
+    image: '/images/projects/support-agent.webp',
+    tools: ['Python', 'FastAPI', 'LangGraph', 'PostgreSQL', 'React', 'TypeScript']
+  },
   {
     slug: 'abhyaas',
     organisation: 'Personal Project',
@@ -49,17 +61,5 @@ export const projects: Project[] = [
     href: 'https://github.com/cb-here/QuickServe',
     image: '/images/projects/quickserve.webp',
     tools: ['React', 'Node.js', 'MongoDB']
-  },
-  {
-    slug: 'personal-learning-path',
-    organisation: 'Personal Project',
-    role: 'Full Stack Developer',
-    logo: '/images/projects/personal-learning-path-logo.webp',
-    title: 'Personal Learning Path',
-    description: 'Personalized learning roadmap generator with progress tracking.',
-    status: 'Deployed',
-    href: 'https://personal-learning-path.vercel.app/',
-    image: '/images/projects/personal-learning-path.webp',
-    tools: ['React', 'TypeScript', 'Vercel', 'Node', 'Express']
   }
 ]
